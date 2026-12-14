@@ -165,9 +165,9 @@ export function LiquidChromeHero({ endpoint }: LiquidChromeHeroProps) {
       <canvas ref={canvasRef} className="liquid-hero-canvas" aria-hidden="true" />
       <div className="liquid-hero-vignette" />
       <header className="liquid-hero-header">
-        <a className="liquid-brand" href="/" aria-label="Silo home">
-          <img src="/logo.png" alt="Silo rabbit logo" />
-          <span>SILO</span>
+        <a className="liquid-brand" href="/" aria-label="AEONX home">
+          <img src="/logo.png" alt="AEONX rabbit logo" />
+          <span>AEONX</span>
         </a>
         <motion.a whileHover={{ y: -2 }} whileTap={{ scale: 0.97 }} className="liquid-admin-link" href="/admin">
           Admin <ArrowUpRight size={15} />
